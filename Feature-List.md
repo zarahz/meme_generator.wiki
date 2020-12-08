@@ -1,3 +1,5 @@
+# 135 Points in total
+
 ## Template images **(8 P)**
 
 * Provide images stored locally on the server AND uploaded by the user **(1 P)**
