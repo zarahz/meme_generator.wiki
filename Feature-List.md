@@ -1,4 +1,4 @@
-## Template images **(8 P)
+## Template images **(8 P)**
 
 * Provide images stored locally on the server AND uploaded by the user **(1 P)**
 
@@ -14,7 +14,7 @@
 
 * Display available images / options to the user (slide show, drop down, overview, etc.) **(1 P)**
 
-## Editing a template
+## Editing a template (28 P)
 
 * Show the current state of the meme to the user **(1 P)**
  
@@ -49,7 +49,7 @@
 * Display the generated image in any way and provide a download button as well as share buttons next to the image **(1 P)**
 
 
-## API
+## API (22 P)
 
 * Create a single image with bottom/top text **(1 P)**
 
@@ -60,7 +60,6 @@
 * Get any previously created image **(1 P)**
 
 * Get a set of images (provided as a zip file) using search parameters (see search). Specify a Maximum amount of retrieved images!  **(2 P)**
-
 
 _Viewing generated memes of others:_
 _Everyone should be able to view generated memes. There can also be many additional features like up/down votes, comments, etc._
@@ -83,7 +82,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 
 
-## Search
+## Search (6 P)
 
 * Filter / sort after creation date **(2 P)**
 
@@ -92,7 +91,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 * Additionally, filter after file format or used template and search after (parts) of the title or use tags **(2 P)**
 
 
-## Authentication, Meme history, and personalized functions
+## Authentication, Meme history, and personalized functions (16 P)
 
 
 * Any form of authentication / logging in **(2 P)**
@@ -108,7 +107,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 * Account bound votes and comments. **(5 P)**
 
 
-## Additional features
+## Additional features (41 P)
 
 * Implement a video stream (actual video) showing memes (like auto play in the slide show view) **(3 P)**
 
