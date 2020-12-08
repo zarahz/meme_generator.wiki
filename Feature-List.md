@@ -1,38 +1,52 @@
-## Template images (8 P)
+## Template images **(8 P)
+
+* Provide images stored locally on the server AND uploaded by the user **(1 P)**
+
+* Provide images downloaded from a user provided URL **(1 P)**
+
+* Provide images downloaded from ImgFlip API **(1 P)**
+
+* Screenshot from user provided URL **(1 P)**
+
+* Hand- (mouse-) drawn **(2 P)**
+
+* Photo from connected camera **(1 P)**
+
+* Display available images / options to the user (slide show, drop down, overview, etc.) **(1 P)**
 
 ## Editing a template
 
-* Show the current state of the meme to the user (1 P)
+* Show the current state of the meme to the user **(1 P)**
  
-* Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position. Additionally one textbox for an image title (1 P)
+* Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position. Additionally one textbox for an image title **(1 P)**
 
-* Add basic text formatting options for the text inside the image (colour, size, bold, italic) (2 P)
+* Add basic text formatting options for the text inside the image (colour, size, bold, italic) **(2 P)**
 
-* Provide a WYSIWYG editor for all text inside the image (2 P)
+* Provide a WYSIWYG editor for all text inside the image **(2 P)**
 
-* Option to add more than two texts to the image (2 P)
+* Option to add more than two texts to the image **(2 P)**
 
-* Append other images (the options to choose additional images might be limited compared to template images) left/right/bottom/top to the current image (3 P)
+* Append other images (the options to choose additional images might be limited compared to template images) left/right/bottom/top to the current image **(3 P)**
 
-* Adjust canvas size freely and add images everywhere (4 P)
+* Adjust canvas size freely and add images everywhere **(4 P)**
 
-* Next / Previous button to cycle through templates (keep other settings, e.g. already entered text) (1 P)
+* Next / Previous button to cycle through templates (keep other settings, e.g. already entered text) **(1 P)**
 
-* Full navigation through all template options (drop down, sidebar, popup or others) (keepother settings, e.g. already entered text) (2 P)
+* Full navigation through all template options (drop down, sidebar, popup or others) (keepother settings, e.g. already entered text) **(2 P)**
 
-* Statistics chart (how often are templates viewed/chosen/generated/viewed (after generation), up voted, etc.) (3 P)
+* Statistics chart (how often are templates viewed/chosen/generated/viewed (after generation), up voted, etc.) **(3 P)**
 
-* One generate button (local generation, server side or third party provider) (1 P)
+* One generate button (local generation, server side or third party provider) **(1 P)**
 
-* Two or three different generate buttons (local generation, server side or third party provider) (1 P)
+* Two or three different generate buttons (local generation, server side or third party provider) **(1 P)**
 
-* Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed) (2 P)
+* Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed) **(2 P)**
 
-* Display the generated image in any way (1 P)
+* Display the generated image in any way **(1 P)**
 
-* Display the generated image in any way and provide a download button next to the image (1 P)
+* Display the generated image in any way and provide a download button next to the image **(1 P)**
 
-* Display the generated image in any way and provide a download button as well as share buttons next to the image (1 P)
+* Display the generated image in any way and provide a download button as well as share buttons next to the image **(1 P)**
 
 
 ## API
@@ -55,55 +69,54 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * additionally provide passive information per image (views/votes/comments) **(1 P)**
 
-* additionally provide interaction for each image (up/down vote, download, share)
+* additionally provide interaction for each image (up/down vote, download, share) **(3 P)**
 
 * Single View: present one image with simple passive information in a slide show (including left/right buttons) **(1 P)**
 
-* Present the information in graphical form (up votes/views over time, portion of created images, portion of views, etc.)
+* Present the information in graphical form (up votes/views over time, portion of created images, portion of views, etc.) **(2 P)**
 
 * Additionally, add a random button **(1 P)**
 
-* additionally add an auto play button (goes to next image every X seconds) with the option for going through images random or ordered
+* additionally add an auto play button (goes to next image every X seconds) with the option for going through images random or ordered **(2 P)**
 
-* Add sort/search/filter options to both pages (see search)
+* Add sort/search/filter options to both pages (see search) **(2 P)**
 
 
 
 ## Search
 
-* Filter / sort after creation date
+* Filter / sort after creation date **(2 P)**
 
-* Additionally, filter / sort after views or votes
+* Additionally, filter / sort after views or votes **(2 P)**
 
-* Additionally, filter after file format or used template and search after (parts) of the title
-or use tags
+* Additionally, filter after file format or used template and search after (parts) of the title or use tags **(2 P)**
 
 
 ## Authentication, Meme history, and personalized functions
 
 
-* Any form of authentication / logging in
+* Any form of authentication / logging in **(2 P)**
 
-* Sign in with eMail/Name and Password
+* Sign in with eMail/Name and Password **(2 P)**
 
-* On meme creation, option to mark as private/unlisted/public
+* On meme creation, option to mark as private/unlisted/public **(3 P)**
 
-* Show own history of created memes
+* Show own history of created memes **(2 P)**
 
-* Including unfinished drafts (add save as draft and continue draft options)
+* Including unfinished drafts (add save as draft and continue draft options) **(2 P)**
 
-* Account bound votes and comments.
+* Account bound votes and comments. **(5 P)**
 
 
 ## Additional features
 
-* Implement a video stream (actual video) showing memes (like auto play in the slide show view)
+* Implement a video stream (actual video) showing memes (like auto play in the slide show view) **(3 P)**
 
 * encrypt the Video stream **(1 P)**
 
-* Include gifs as possible templates (static caption)
+* Include gifs as possible templates (static caption) **(2 P)**
 
-* Include gifs as possible templates (changing caption)
+* Include gifs as possible templates (changing caption) **(2 P)**
 
 * Include videos as possible templates (no caption, only upload) **(1 P)**
 
