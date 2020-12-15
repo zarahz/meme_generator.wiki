@@ -2,11 +2,11 @@
 
 ## Template images **(8 P)**
 
-* ~~Provide images stored locally on the server AND uploaded by the user **(1 P)**~~
+* ~~Provide images stored locally on the server AND uploaded by the user~~ **(1 P)**
 
-* Provide images downloaded from a user provided URL **(1 P)**
+* ~~Provide images downloaded from a user provided URL~~ **(1 P)**
 
-* Provide images downloaded from ImgFlip API **(1 P)**
+* ~~Provide images downloaded from ImgFlip API~~ **(1 P)**
 
 * Screenshot from user provided URL **(1 P)**
 
@@ -18,7 +18,7 @@
 
 ## Editing a template (28 P)
 
-* Show the current state of the meme to the user **(1 P)**
+* ~~Show the current state of the meme to the user~~ **(1 P)**
  
 * Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position. Additionally one textbox for an image title **(1 P)**
 
@@ -53,7 +53,7 @@
 
 ## API (22 P)
 
-* Create a single image with bottom/top text **(1 P)**
+* ~~Create a single image with bottom/top text~~ **(1 P)**
 
 * Create a single image with multiple textboxes at chosen locations and text format. **(2 P)**
 
@@ -66,7 +66,7 @@
 _Viewing generated memes of others:_
 _Everyone should be able to view generated memes. There can also be many additional features like up/down votes, comments, etc._
 
-* Overview: present an overview showing image and title (e.g. endless scroll) **(1 P)**
+* ~~Overview: present an overview showing image and title (e.g. endless scroll)~~ **(1 P)**
 
 * additionally provide passive information per image (views/votes/comments) **(1 P)**
 
