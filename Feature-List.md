@@ -2,7 +2,7 @@
 
 ## Template images **(8 P)**
 
-* ~~Provide images stored locally on the server AND uploaded by the user~~ **(1 P)**
+* Provide images stored locally on the server AND uploaded by the user **(1 P)**
 
 * ~~Provide images downloaded from a user provided URL~~ **(1 P)**
 
