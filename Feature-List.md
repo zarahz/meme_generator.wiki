@@ -1,5 +1,24 @@
 # 135 Points in total
 
+Points Project-Grade
+
+|  Points |  Project Grade |
+|---|---|
+| 10  | 4.0 |
+| 20  | 3.7 |
+| 30  | 3.3 |
+| 40  | 3.0 |
+| 50  | 2.7 |
+| 60  | 2.3 |
+| 70  | 2.0 |
+| 80  | 1.7 |
+| 90  | 1.3 |
+| 100 | 1.0 |
+
+
+
+
+
 ## Template images **(8 P)**
 
 * Provide images stored locally on the server AND uploaded by the user **(1 P)**
