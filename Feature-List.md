@@ -70,7 +70,7 @@ Points Project-Grade
 * Display the generated image in any way and provide a download button as well as share buttons next to the image **(1 P)**
 
 
-## API (22 P)
+## API (9 P)
 
 * ~~Create a single image with bottom/top text~~ **(1 P)**
 
@@ -82,7 +82,7 @@ Points Project-Grade
 
 * Get a set of images (provided as a zip file) using search parameters (see search). Specify a Maximum amount of retrieved images!  **(2 P)**
 
-_Viewing generated memes of others:_
+## Viewing generated memes of others (13 P)
 _Everyone should be able to view generated memes. There can also be many additional features like up/down votes, comments, etc._
 
 * ~~Overview: present an overview showing image and title (e.g. endless scroll)~~ **(1 P)**
