@@ -21,7 +21,7 @@ Points Project-Grade
 
 ## Template images **(8 P)**
 
-* Provide images stored locally on the server AND uploaded by the user **(1 P)**
+* ~~Provide images stored locally on the server AND uploaded by the user~~ **(1 P)**
 
 * ~~Provide images downloaded from a user provided URL~~ **(1 P)**
 
@@ -29,17 +29,17 @@ Points Project-Grade
 
 * Screenshot from user provided URL **(1 P)**
 
-* Hand- (mouse-) drawn **(2 P)**
+* ~~Hand- (mouse-) drawn~~ **(2 P)**
 
 * Photo from connected camera **(1 P)**
 
-* Display available images / options to the user (slide show, drop down, overview, etc.) **(1 P)**
+* ~~Display available images / options to the user (slide show, drop down, overview, etc.)~~ **(1 P)**
 
 ## Editing a template (28 P)
 
 * ~~Show the current state of the meme to the user~~ **(1 P)**
  
-* Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position. Additionally one textbox for an image title **(1 P)**
+* ~~Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position.~~  **Additionally one textbox for an image title** **(1 P)**
 
 * Add basic text formatting options for the text inside the image (colour, size, bold, italic) **(2 P)**
 
@@ -53,21 +53,21 @@ Points Project-Grade
 
 * Next / Previous button to cycle through templates (keep other settings, e.g. already entered text) **(1 P)**
 
-* Full navigation through all template options (drop down, sidebar, popup or others) (keepother settings, e.g. already entered text) **(2 P)**
+* ~~Full navigation through all template options (drop down, sidebar, popup or others) (keep other settings, e.g. already entered text)~~  **(2 P)**
 
 * Statistics chart (how often are templates viewed/chosen/generated/viewed (after generation), up voted, etc.) **(3 P)**
 
-* One generate button (local generation, server side or third party provider) **(1 P)**
+* ~~One generate button (local generation, server side or third party provider)~~ **(1 P)**
 
 * Two or three different generate buttons (local generation, server side or third party provider) **(1 P)**
 
 * Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed) **(2 P)**
 
-* Display the generated image in any way **(1 P)**
+* ~~Display the generated image in any way~~ **(1 P)**
 
-* Display the generated image in any way and provide a download button next to the image **(1 P)**
+* ~~Display the generated image in any way and provide a download button next to the image~~ **(1 P)**
 
-* Display the generated image in any way and provide a download button as well as share buttons next to the image **(1 P)**
+* Display the generated image in any way and provide a download button **as well as share buttons next to the image** **(1 P)**
 
 
 ## API (9 P)
@@ -78,7 +78,7 @@ Points Project-Grade
 
 * Create a set of images (provided as a zip file), e.g. from one image but a list of different texts  **(3 P)**
 
-* Get any previously created image **(1 P)**
+* ~~Get any previously created image~~ **(1 P)**
 
 * Get a set of images (provided as a zip file) using search parameters (see search). Specify a Maximum amount of retrieved images!  **(2 P)**
 
@@ -87,9 +87,9 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * ~~Overview: present an overview showing image and title (e.g. endless scroll)~~ **(1 P)**
 
-* additionally provide passive information per image (views/votes/comments) **(1 P)**
+* ~~additionally provide passive information per image (views/votes/comments)~~ **(1 P)**
 
-* additionally provide interaction for each image (up/down vote, download, share) **(3 P)**
+* additionally provide interaction for each image (up/down vote, **download**, share) **(3 P)**
 
 * Single View: present one image with simple passive information in a slide show (including left/right buttons) **(1 P)**
 
@@ -115,17 +115,17 @@ _Everyone should be able to view generated memes. There can also be many additio
 ## Authentication, Meme history, and personalized functions (16 P)
 
 
-* Any form of authentication / logging in **(2 P)**
+* ~~Any form of authentication / logging in~~ **(2 P)**
 
-* Sign in with eMail/Name and Password **(2 P)**
+* ~~Sign in with eMail/Name and Password~~ **(2 P)**
 
 * On meme creation, option to mark as private/unlisted/public **(3 P)**
 
-* Show own history of created memes **(2 P)**
+* ~~Show own history of created memes~~ **(2 P)**
 
-* Including unfinished drafts (add save as draft and continue draft options) **(2 P)**
+* Including unfinished drafts (**plural**) (add save as draft and continue draft options) **(2 P)**
 
-* Account bound votes and comments. **(5 P)**
+* ~~Account bound votes and comments.~~ **(5 P)**
 
 
 ## Additional features (41 P)
