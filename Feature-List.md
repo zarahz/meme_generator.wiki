@@ -39,7 +39,7 @@ Points Project-Grade
 
 * ~~Show the current state of the meme to the user~~ **(1 P)**
  
-* ~~Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position.~~  **Additionally one textbox for an image title** **(1 P)**
+* ~~Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position.Additionally one textbox for an image title~~ **(1 P)**
 
 * Add basic text formatting options for the text inside the image (colour, size, bold, italic) **(2 P)**
 
