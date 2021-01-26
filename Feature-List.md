@@ -27,11 +27,11 @@ Points Project-Grade
 
 * ~~Provide images downloaded from ImgFlip API~~ **(1 P)**
 
-* Screenshot from user provided URL **(1 P)**
+* ~~Screenshot from user provided URL~~ **(1 P)**
 
 * ~~Hand- (mouse-) drawn~~ **(2 P)**
 
-* Photo from connected camera **(1 P)**
+* ~~Photo from connected camera~~ **(1 P)**
 
 * ~~Display available images / options to the user (slide show, drop down, overview, etc.)~~ **(1 P)**
 
