@@ -47,9 +47,9 @@ Points Project-Grade
 
 * Option to add more than two texts to the image **(2 P)**
 
-* Append other images (the options to choose additional images might be limited compared to template images) left/right/bottom/top to the current image **(3 P)**
+* ~~Append other images (the options to choose additional images might be limited compared to template images) left/right/bottom/top to the current image~~ **(3 P)**
 
-* Adjust canvas size freely and add images everywhere **(4 P)**
+* ~~Adjust canvas size freely and add images everywhere~~ **(4 P)**
 
 * Next / Previous button to cycle through templates (keep other settings, e.g. already entered text) **(1 P)**
 
@@ -67,7 +67,7 @@ Points Project-Grade
 
 * ~~Display the generated image in any way and provide a download button next to the image~~ **(1 P)**
 
-* Display the generated image in any way and provide a download button **as well as share buttons next to the image** **(1 P)**
+* ~~Display the generated image in any way and provide a download button as well as share buttons next to the image~~ **(1 P)**
 
 
 ## API (9 P)
@@ -91,11 +91,11 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * additionally provide interaction for each image (up/down vote, **download**, share) **(3 P)**
 
-* Single View: present one image with simple passive information in a slide show (including left/right buttons) **(1 P)**
+* Single View: present one image with simple passive information in a slide show **(including left/right buttons)** **(1 P)**
 
 * Present the information in graphical form (up votes/views over time, portion of created images, portion of views, etc.) **(2 P)**
 
-* Additionally, add a random button **(1 P)**
+* ~~Additionally, add a random button~~ **(1 P)**
 
 * additionally add an auto play button (goes to next image every X seconds) with the option for going through images random or ordered **(2 P)**
 
@@ -119,11 +119,11 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * ~~Sign in with eMail/Name and Password~~ **(2 P)**
 
-* On meme creation, option to mark as private/unlisted/public **(3 P)**
+* ~~On meme creation, option to mark as private/unlisted/public~~ **(3 P)**
 
 * ~~Show own history of created memes~~ **(2 P)**
 
-* Including unfinished drafts (**plural**) (add save as draft and continue draft options) **(2 P)**
+* ~~Including unfinished drafts (**plural**) (add save as draft and continue draft options)~~ **(2 P)**
 
 * ~~Account bound votes and comments.~~ **(5 P)**
 
