@@ -89,7 +89,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * ~~additionally provide passive information per image (views/votes/comments)~~ **(1 P)**
 
-* additionally provide interaction for each image (up/down vote, **download**, share) **(3 P)**
+* ~~additionally provide interaction for each image (up/down vote, download, share)~~ **(3 P)**
 
 * Single View: present one image with simple passive information in a slide show **(including left/right buttons)** **(1 P)**
 
