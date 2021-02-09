@@ -41,17 +41,17 @@ Points Project-Grade
  
 * ~~Provide two text inputs for top and bottom and corresponding coordinate fields to adjust the position.Additionally one textbox for an image title~~ **(1 P)**
 
-* Add basic text formatting options for the text inside the image (colour, size, bold, italic) **(2 P)**
+* ~~Add basic text formatting options for the text inside the image (colour, size, bold, italic)~~ **(2 P)**
 
 * Provide a WYSIWYG editor for all text inside the image **(2 P)**
 
-* Option to add more than two texts to the image **(2 P)**
+* ~~Option to add more than two texts to the image~~ **(2 P)**
 
 * ~~Append other images (the options to choose additional images might be limited compared to template images) left/right/bottom/top to the current image~~ **(3 P)**
 
 * ~~Adjust canvas size freely and add images everywhere~~ **(4 P)**
 
-* Next / Previous button to cycle through templates (keep other settings, e.g. already entered text) **(1 P)**
+* ~~Next / Previous button to cycle through templates (keep other settings, e.g. already entered text)~~ **(1 P)**
 
 * ~~Full navigation through all template options (drop down, sidebar, popup or others) (keep other settings, e.g. already entered text)~~  **(2 P)**
 
@@ -105,9 +105,9 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 ## Search (6 P)
 
-* Filter / sort after creation date **(2 P)**
+* ~~Filter / sort after creation date~~ **(2 P)**
 
-* Additionally, filter / sort after views or votes **(2 P)**
+* ~~Additionally, filter / sort after views or votes~~ **(2 P)**
 
 * Additionally, filter after file format or used template and search after (parts) of the title or use tags **(2 P)**
 
