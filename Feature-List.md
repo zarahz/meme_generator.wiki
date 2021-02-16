@@ -43,7 +43,7 @@ Points Project-Grade
 
 * ~~Add basic text formatting options for the text inside the image (colour, size, bold, italic)~~ **(2 P)**
 
-* Provide a WYSIWYG editor for all text inside the image **(2 P)**
+* ~~Provide a WYSIWYG editor for all text inside the image~~ **(2 P)**
 
 * ~~Option to add more than two texts to the image~~ **(2 P)**
 
@@ -59,7 +59,7 @@ Points Project-Grade
 
 * ~~One generate button (local generation, server side or third party provider)~~ **(1 P)**
 
-* Two or three different generate buttons (local generation, server side or third party provider) **(1 P)**
+* ~~Two or three different generate buttons (local generation, server side or third party provider)~~ **(1 P)**
 
 * Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed) **(2 P)**
 
@@ -74,7 +74,7 @@ Points Project-Grade
 
 * ~~Create a single image with bottom/top text~~ **(1 P)**
 
-* Create a single image with multiple textboxes at chosen locations and text format. **(2 P)**
+* Create a single image with multiple textboxes at chosen locations and **text format**. **(2 P)**
 
 * Create a set of images (provided as a zip file), e.g. from one image but a list of different texts  **(3 P)**
 
@@ -138,11 +138,11 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * Include gifs as possible templates (changing caption) **(2 P)**
 
-* Include videos as possible templates (no caption, only upload) **(1 P)**
+* ~~Include videos as possible templates (no caption, only upload)~~ **(1 P)**
 
-* Include videos as possible templates (static caption) **(3 P)**
+* ~~Include videos as possible templates (static caption)~~ **(3 P)**
 
-* Include videos as possible templates (changing caption) **(5 P)**
+* ~~Include videos as possible templates (changing caption)~~ **(5 P)**
 
 * Speech to text: allow for dictating captions **(5 P)**
 
