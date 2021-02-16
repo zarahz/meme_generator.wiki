@@ -4,7 +4,7 @@ Welcome to the meme_generator wiki!
 
 [[Feature List|Feature List]]
 
-Deadline probably beginning of march (3rd of march)
+Deadline: Feb. 28th
 
 
 # Setup 
