@@ -74,13 +74,13 @@ Points Project-Grade
 
 * ~~Create a single image with bottom/top text~~ **(1 P)**
 
-* Create a single image with multiple textboxes at chosen locations and **text format**. **(2 P)**
+* ~~Create a single image with multiple textboxes at chosen locations~~ and **text format**. **(2 P)**
 
 * Create a set of images (provided as a zip file), e.g. from one image but a list of different texts  **(3 P)**
 
 * ~~Get any previously created image~~ **(1 P)**
 
-* Get a set of images (provided as a zip file) using search parameters (see search). Specify a Maximum amount of retrieved images!  **(2 P)**
+* ~~Get a set of images (provided as a zip file) using search parameters (see search). Specify a Maximum amount of retrieved images!~~  **(2 P)**
 
 ## Viewing generated memes of others (13 P)
 _Everyone should be able to view generated memes. There can also be many additional features like up/down votes, comments, etc._
