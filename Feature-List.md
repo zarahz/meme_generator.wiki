@@ -91,28 +91,28 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * ~~additionally provide interaction for each image (up/down vote, download, share)~~ **(3 P)**
 
-* Single View: present one image with simple passive information in a slide show **(including left/right buttons)** **(1 P)**
+* ~~Single View: present one image with simple passive information in a slide show (including left/right buttons)~~ **(1 P)**
 
-* Present the information in graphical form (up votes/views over time, portion of created images, portion of views, etc.) **(2 P)**
+* ~~Present the information in graphical form (up votes/views over time, portion of created images, portion of views, etc.)~~ **(2 P)**
 
 * ~~Additionally, add a random button~~ **(1 P)**
 
 * additionally add an auto play button (goes to next image every X seconds) with the option for going through images random or ordered **(2 P)**
 
-* Add sort/search/filter options to both pages (see search) **(2 P)**
+* ~~Add sort/search/filter options to both pages (see search)~~ **(2 P)**
 
 
 
-## Search (6 P)
+## ~~Search~~ (6 P)
 
 * ~~Filter / sort after creation date~~ **(2 P)**
 
 * ~~Additionally, filter / sort after views or votes~~ **(2 P)**
 
-* Additionally, filter after file format or used template and search after (parts) of the title or use tags **(2 P)**
+* ~~Additionally, filter after file format or used template and search after (parts) of the title or use tags~~ **(2 P)**
 
 
-## Authentication, Meme history, and personalized functions (16 P)
+## ~~Authentication, Meme history, and personalized functions~~ (16 P)
 
 
 * ~~Any form of authentication / logging in~~ **(2 P)**
@@ -134,7 +134,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * encrypt the Video stream **(1 P)**
 
-* Include gifs as possible templates (static caption) **(2 P)**
+* ~~Include gifs as possible templates (static caption)~~ **(2 P)**
 
 * Include gifs as possible templates (changing caption) **(2 P)**
 
@@ -144,7 +144,7 @@ _Everyone should be able to view generated memes. There can also be many additio
 
 * ~~Include videos as possible templates (changing caption)~~ **(5 P)**
 
-* Speech to text: allow for dictating captions **(5 P)**
+* ~~Speech to text: allow for dictating captions~~ (in chrome) **(5 P)**
 
 * Implement a full voice control including dictating text (e.g. selecting template, etc.) **(10 P)**
 
@@ -160,6 +160,8 @@ _Everyone should be able to view generated memes. There can also be many additio
 * Write automated tests covering 100% of the code **(3 P)**
 
 * Everything is implemented in React **(2 P)**
+
+Well structued: Maybe? Depends on who you ask.
 
 * Code: well-structured **(2 P)**
 
