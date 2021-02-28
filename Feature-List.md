@@ -19,7 +19,7 @@ Points Project-Grade
 
 
 
-## Template images **(8 P)**
+## ~~Template images~~ **(8 P)**
 
 * ~~Provide images stored locally on the server AND uploaded by the user~~ **(1 P)**
 
@@ -35,7 +35,7 @@ Points Project-Grade
 
 * ~~Display available images / options to the user (slide show, drop down, overview, etc.)~~ **(1 P)**
 
-## Editing a template (28 P)
+## ~~Editing a template~~ (28 P)
 
 * ~~Show the current state of the meme to the user~~ **(1 P)**
  
@@ -55,13 +55,13 @@ Points Project-Grade
 
 * ~~Full navigation through all template options (drop down, sidebar, popup or others) (keep other settings, e.g. already entered text)~~  **(2 P)**
 
-* Statistics chart (how often are templates viewed/chosen/generated/viewed (after generation), up voted, etc.) **(3 P)**
+* ~~Statistics chart (how often are templates viewed/chosen/generated/viewed (after generation), up voted, etc.)~~ **(3 P)**
 
 * ~~One generate button (local generation, server side or third party provider)~~ **(1 P)**
 
 * ~~Two or three different generate buttons (local generation, server side or third party provider)~~ **(1 P)**
 
-* Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed) **(2 P)**
+* ~~Two or three generate buttons with the option to choose a maximum file-size before generation (which the generated image then does not exceed)~~ **(2 P)**
 
 * ~~Display the generated image in any way~~ **(1 P)**
 
